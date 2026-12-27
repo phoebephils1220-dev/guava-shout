@@ -1,0 +1,11 @@
+{
+  "contracts": [
+    {
+      "name": "GuavaShoutc186",
+      "args": {
+        "gd_": "${GOODDOLLAR}",
+        "publisher_": "${DEPLOYER}"
+      }
+    }
+  ]
+}
